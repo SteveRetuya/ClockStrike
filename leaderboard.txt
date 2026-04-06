@@ -1,0 +1,3 @@
+Player1 100
+Player2 0
+Player3 600
